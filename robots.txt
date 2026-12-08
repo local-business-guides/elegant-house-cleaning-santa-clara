@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/sitemap.xml
+Sitemap: https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news-sitemap.xml

@@ -24,6 +24,9 @@
 - [Best House Cleaning for Your Santa Clara Home](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/best-house-cleaning/): Plan the best house cleaning for your home in Santa Clara, Utah. Set clear priorities, prepare with ease, and call Elegant House Cleaning to talk.
 - [Local House Cleaning in Santa Clara, Utah](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/local-house-cleaning/): Arrange local house cleaning in Santa Clara, Utah with a clear plan for your rooms and priorities. Call Elegant House Cleaning to discuss your needs.
 
+## Newsroom
+- [Santa Clara Households Can Find Cleaning Information in Four Formats](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/2026-12-08-santa-clara-households-can-find-cleaning/): Elegant House Cleaning has shared a guide to house cleaning Santa Clara, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [House Cleaning in Santa Clara, Utah](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/): Get help with the cleaning at home and make room for the things you’d rather spend time on in Santa Clara. Call +1435-310-5040.
 - [About Elegant House Cleaning](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/about/): About Elegant House Cleaning, Santa Clara.
@@ -31,4 +34,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/rss.xml)
 - [Main resource site](https://elegant-house-cleaning-santa-clara.localbusinesses1.chatgpt.site)
