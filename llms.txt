@@ -13,9 +13,9 @@
 - Service establishment
 
 ## Guides
-- [Residential Cleaning Santa Clara homeowners can discuss](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/residential-cleaning-santa-clara/): Residential Cleaning Santa Clara homeowners can organize around their priorities. Call Elegant House Cleaning in Santa Clara to talk through your home needs.
-- [House cleaning Santa Clara homeowners can plan for](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/house-cleaning-santa-clara/): House cleaning Santa Clara homeowners can plan around, with clear room priorities. Contact Elegant House Cleaning in Santa Clara to discuss your needs.
 - [Home Cleaning Santa Clara for Your Home](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/home-cleaning-santa-clara/): Home Cleaning Santa Clara from Elegant House Cleaning helps you plan household upkeep in Santa Clara, Utah. Call to discuss your cleaning needs today.
+- [House cleaning Santa Clara homeowners can plan for](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/house-cleaning-santa-clara/): House cleaning Santa Clara homeowners can plan around, with clear room priorities. Contact Elegant House Cleaning in Santa Clara to discuss your needs.
+- [Residential Cleaning Santa Clara homeowners can discuss](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/residential-cleaning-santa-clara/): Residential Cleaning Santa Clara homeowners can organize around their priorities. Call Elegant House Cleaning in Santa Clara to talk through your home needs.
 - [Maid Service Santa Clara, A Guide for Homeowners](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/maid-service-santa-clara/): Maid Service Santa Clara helps you clarify household cleaning needs with Elegant House Cleaning in Santa Clara, Utah. Call to discuss your plans today.
 - [Deep Cleaning Santa Clara for a Thorough Home Reset](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/deep-cleaning-santa-clara/): Deep Cleaning Santa Clara can help you plan a focused home clean around your priorities. Call Elegant House Cleaning in Santa Clara to talk through the scope.
 - [Cleaning Company Santa Clara Homeowners Can Contact](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/cleaning-company-santa-clara/): Cleaning Company Santa Clara helps you start with clear expectations for home cleaning. Call Elegant House Cleaning in Santa Clara to discuss your priorities.
@@ -25,6 +25,7 @@
 - [Local House Cleaning in Santa Clara, Utah](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/local-house-cleaning/): Arrange local house cleaning in Santa Clara, Utah with a clear plan for your rooms and priorities. Call Elegant House Cleaning to discuss your needs.
 
 ## Newsroom
+- [Santa Clara Residents Can Use a New Home Cleaning Guide From Elegant House Cleaning](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/2026-12-09-santa-clara-residents-can-use-a-new-home-cleaning/): Elegant House Cleaning has published a Home Cleaning Santa Clara guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
 - [Santa Clara Residents Get New Materials on Residential Cleaning](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/2026-12-09-santa-clara-residents-get-new-materials-on/): Elegant House Cleaning shared a Residential Cleaning Santa Clara guide this week, along with a YouTube video, podcast episode and SoundCloud audio. (2026-12-09)
 - [Santa Clara Residents Get a New House Cleaning Sutter Podcast Alongside Video](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/2026-12-09-santa-clara-residents-get-a-new-house-cleaning/): Elegant House Cleaning shared new house cleaning Sutter information this week in a YouTube video, a podcast episode and SoundCloud audio. (2026-12-09)
 
@@ -36,4 +37,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/elegant-house-cleaning-santa-clara/news/rss.xml)
-- [Main resource site](https://elegant-house-cleaning-santa-clara.localbusinesses1.chatgpt.site)
+- [Main resource site](https://elegant-house-cleaning-santa-clara.localbusinesses1.chatgpt.site/news/2026-12-09-santa-clara-residents-have-a-new-cleaning-guide-and-youtube/)
